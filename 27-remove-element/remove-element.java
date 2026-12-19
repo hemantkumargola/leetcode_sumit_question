@@ -1,17 +1,17 @@
 class Solution {
     public int removeElement(int[] arr, int val) {
         int n = arr.length;
-        int idx =0;
+        int idxs =0;
         for(int i =0;i<n;i++){
             if(arr[i]!=val){
-                arr[idx]=arr[i];
-                idx++;
+                arr[idxs]=arr[i];
+                idxs++;
 
             }
             
 
         }
-    return idx;
+    return idxs;
     }
 }
 
