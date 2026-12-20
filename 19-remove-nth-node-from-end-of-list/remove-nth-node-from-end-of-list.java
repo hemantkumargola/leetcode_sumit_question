@@ -12,7 +12,7 @@ class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
         ListNode slow = head;
         ListNode fast = head;
-            // move to n step 
+            // move to n step s
         for(int i =1;i<=n;i++){
             fast = fast.next;
         }
