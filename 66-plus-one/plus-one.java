@@ -15,6 +15,6 @@ class Solution {
         result[0] = 1;
 
         return result;
-    }
+    }//tuetyjhngb
 }
 //bieyrft7w
