@@ -32,11 +32,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0047-permutations-ii) |
 ## Array
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0033-search-in-rotated-sorted-array) |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0047-permutations-ii) |
 ## Binary Search
 |  |
@@ -50,4 +52,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Hash Table
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
