@@ -1,33 +1,59 @@
-
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
 class Solution {
-    public ListNode removeNthFromEnd(ListNode head, int n) {
-        ListNode slow = head;
-        ListNode fast = head;
-            // move to n step s
-        for(int i =1;i<=n;i++){
-            fast = fast.next;
-        }
-        if(fast==null){  // n == l 
-        // i have delete to head
 
-            return head.next;
+    public void solveSudoku(char[][] board) {
+        solve(board);
+    }
+
+    private boolean solve(char[][] board) {
+
+        for (int row = 0; row < 9; row++) {
+
+            for (int col = 0; col < 9; col++) {
+
+                if (board[row][col] == '.') {
+
+                    for (char ch = '1'; ch <= '9'; ch++) {
+
+                        if (isValid(board, row, col, ch)) {
+
+                            board[row][col] = ch;
+
+                            if (solve(board))
+                                return true;
+
+                            // Backtrack
+                            board[row][col] = '.';
+                        }
+                    }
+
+                    return false;
+                }
+            }
         }
-// move slow and fast together till fast will be become tail 
-        while(fast.next !=null){
-            slow = slow.next;
-            fast = fast.next;
+
+        return true;
+    }
+
+    private boolean isValid(char[][] board, int row, int col, char ch) {
+
+        for (int i = 0; i < 9; i++) {
+
+            // Row check
+            if (board[row][i] == ch)
+                return false;
+
+            // Column check
+            if (board[i][col] == ch)
+                return false;
+
+            // 3x3 Box check
+            int newRow = 3 * (row / 3) + i / 3;
+            int newCol = 3 * (col / 3) + i % 3;
+
+            if (board[newRow][newCol] == ch)
+                return false;
         }
-        slow.next = slow.next.next;
-        return head;
+
+        return true;
     }
 }
