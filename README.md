@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0022-generate-parentheses) |
+| [0063-unique-paths-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0063-unique-paths-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0047-permutations-ii) |
+| [0063-unique-paths-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0063-unique-paths-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0063-unique-paths-ii) |
 ## Algorithm X
 |  |
 | ------- |
