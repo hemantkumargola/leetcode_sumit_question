@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0022-generate-parentheses) |
 | [0063-unique-paths-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0070-climbing-stairs) |
 ## Backtracking
 |  |
 | ------- |
@@ -87,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0100-same-tree) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
