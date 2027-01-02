@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0047-permutations-ii) |
+| [0090-subsets-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0090-subsets-ii) |
 ## Array
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0047-permutations-ii) |
 | [0063-unique-paths-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0063-unique-paths-ii) |
+| [0090-subsets-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0090-subsets-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0070-climbing-stairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/hemantkumargola/leetcode_sumit_question/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
